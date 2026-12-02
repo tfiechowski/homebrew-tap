@@ -1,6 +1,6 @@
 cask "claude-bar-limit" do
-  version "0.1.0"
-  sha256 "75aba3a09d90850d14150782920cb8cde999ab964e0cf0d93186cc119c30fcd2"
+  version "1.1.0"
+  sha256 "8e156705de76ab1667cf540e1fc4549bc4d7ccba62fd16a6b89630fb1ca82f7c"
 
   url "https://github.com/tfiechowski/claude-bar-limit/releases/download/v#{version}/ClaudeBarLimit-#{version}-macOS.zip"
   name "ClaudeBarLimit"
